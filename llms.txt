@@ -1,0 +1,32 @@
+# Dhananjay Misal
+
+> Dhananjay Misal is a young student innovator and entrepreneur from Jalna, Maharashtra, India — founder of Arjuna, a free AI learning platform for Class 9–12 physics, chemistry and mathematics (JEE / MHT CET), and mentor to 300+ students in AI, robotics and electronics.
+
+## About
+
+- Founder, Arjuna Enterprises — Arjuna PCM Simulation ("Learn by Exploring"), a play-first, PhET-style learning platform with 38 interactive simulations, quizzes and an English/Marathi AI assistant.
+- Builder of JARVIS, a Windows 11 voice-first AI assistant, and Arjuna mobile, an Android voice assistant (Hindi, Marathi, English).
+- 1st Runner-Up at the National Innovation Challenge, IIT Delhi League 2025, for CleanSense AutoSan.
+- Top 10 in India for Smart Glasses for the Visually Impaired.
+- Mentor at the Pravara ATL Lab (Atal Tinkering Lab), Pravaranagar, Maharashtra; 12+ innovations.
+- Young entrepreneur from Jalna, Maharashtra, India.
+
+## Projects
+
+- [Arjuna PCM Simulation](https://github.com/misaldhananjay26-beep/Arjuna-pcm-simulation) — interactive PCM learning platform.
+- [JARVIS for Windows 11](https://github.com/misaldhananjay26-beep/Arjuna-pcm-simulation) — voice-first laptop assistant.
+- Smart Glasses for the Visually Impaired — Top 10 in India.
+- CleanSense AutoSan — 1st Runner-Up, IIT Delhi League 2025.
+- Arjuna Rover AI and ATL Mentorship Network.
+
+## Links
+
+- [Portfolio](https://arjunapro.site/)
+- [GitHub](https://github.com/misaldhananjay26-beep)
+- [Instagram](https://www.instagram.com/misaldhananjay_)
+- [LinkedIn](https://www.linkedin.com/in/dhananjay-misal-74a926307)
+- [X](https://x.com/misal53881)
+
+## Media
+
+- Photos, certificates and videos on the portfolio cover IIT Delhi, COEP Pune, the Pravara ATL Lab, Smart Glasses, CleanSense AutoSan, rocket launches, the surveillance drone project, ISRO START, NIBE and National Science Day.
