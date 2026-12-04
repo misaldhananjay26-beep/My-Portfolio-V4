@@ -12,8 +12,8 @@
 <meta name="googlebot" content="index, follow, max-image-preview:large, max-video-preview:-1" />
 <meta name="geo.region" content="IN-MH" />
 <meta name="geo.placename" content="Maharashtra, India" />
-<meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme: light)" />
-<meta name="theme-color" content="#131311" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)" />
 <link rel="canonical" href="https://arjunapro.site/" />
 <!-- Open Graph — how the page, its photos and videos appear when shared or surfaced -->
 <meta property="og:type" content="profile" />
@@ -23,7 +23,7 @@
 <meta property="og:url" content="https://arjunapro.site/" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:image" content="https://arjunapro.site/assets/iit-delhi-runnerup.jpg" />
-<meta property="og:image:alt" content="Dhananjay Misal, 1st Runner-Up at IIT Delhi with the team for CleanSense AutoSan" />
+<meta property="og:image:alt" content="Dhananjay Misal and his team on stage at IIT Delhi holding the 1st Runner-Up trophy and certificates for CleanSense AutoSan at the National Innovation Challenge" />
 <meta property="og:image:width" content="1600" />
 <meta property="og:image:height" content="1066" />
 <meta property="profile:first_name" content="Dhananjay" />
@@ -33,7 +33,7 @@
 <meta name="twitter:title" content="Dhananjay Misal — Young Innovator &amp; Entrepreneur, Maharashtra, India" />
 <meta name="twitter:description" content="Founder of Arjuna · 1st Runner-Up at IIT Delhi · Top 10 in India for Smart Glasses · Mentor to 300+ students in AI, robotics and electronics." />
 <meta name="twitter:image" content="https://arjunapro.site/assets/iit-delhi-runnerup.jpg" />
-<meta name="twitter:image:alt" content="Dhananjay Misal, 1st Runner-Up at IIT Delhi with the team for CleanSense AutoSan" />
+<meta name="twitter:image:alt" content="Dhananjay Misal and his team on stage at IIT Delhi holding the 1st Runner-Up trophy and certificates for CleanSense AutoSan at the National Innovation Challenge" />
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5070885459873158"
      crossorigin="anonymous"></script>
@@ -190,35 +190,44 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --bg:#f4f4f1;
-    --bg-raised:#ececea;
-    --ink:#171713;
-    --ink-soft:#4c4c45;
-    --ink-faint:#83837a;
-    --line:rgba(23,23,19,.16);
-    --line-strong:rgba(23,23,19,.85);
+    --bg:#faf8f3;
+    --bg-raised:#f0ede4;
+    --surface:#ffffff;
+    --ink:#191914;
+    --ink-soft:#4a4940;
+    --ink-faint:#6e6c60;
+    --line:rgba(25,25,20,.14);
+    --line-strong:rgba(25,25,20,.88);
     --accent:#b45309;
-    --accent-ink:#92400e;
-    --accent-soft:rgba(180,83,9,.09);
+    --accent-deep:#92400e;
+    --accent-ink:#8a3a08;
+    --accent-soft:rgba(180,83,9,.08);
+    --accent-glow:rgba(180,83,9,.16);
     --photo-frame:#ffffff;
-    --shadow:0 18px 44px rgba(23,23,19,.14);
-    --header-bg:rgba(244,244,241,.88);
+    --shadow:0 20px 50px rgba(25,25,20,.12),0 2px 8px rgba(25,25,20,.06);
+    --shadow-sm:0 4px 18px rgba(25,25,20,.08);
+    --header-bg:rgba(250,248,243,.92);
+    --ease:cubic-bezier(.22,1,.36,1);
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#131311;
-      --bg-raised:#1c1c19;
-      --ink:#eceade;
-      --ink-soft:#b9b7aa;
-      --ink-faint:#8a887c;
-      --line:rgba(236,234,222,.16);
-      --line-strong:rgba(236,234,222,.85);
-      --accent:#eda93c;
-      --accent-ink:#f5c15c;
-      --accent-soft:rgba(237,169,60,.10);
-      --photo-frame:#1c1c19;
-      --shadow:0 18px 44px rgba(0,0,0,.5);
-      --header-bg:rgba(19,19,17,.86);
+      --bg:#121210;
+      --bg-raised:#1e1e1a;
+      --surface:#1e1e1a;
+      --ink:#f2efe6;
+      --ink-soft:#c6c3b6;
+      --ink-faint:#9c998d;
+      --line:rgba(242,239,230,.15);
+      --line-strong:rgba(242,239,230,.85);
+      --accent:#f0b44a;
+      --accent-deep:#eda93c;
+      --accent-ink:#f5c86b;
+      --accent-soft:rgba(240,180,74,.10);
+      --accent-glow:rgba(240,180,74,.16);
+      --photo-frame:#1e1e1a;
+      --shadow:0 20px 50px rgba(0,0,0,.55),0 2px 8px rgba(0,0,0,.35);
+      --shadow-sm:0 4px 18px rgba(0,0,0,.35);
+      --header-bg:rgba(18,18,16,.9);
     }
   }
   *{box-sizing:border-box}
@@ -451,8 +460,6 @@
   .contact-big .serif-i{color:var(--accent-ink);font-weight:500;letter-spacing:-.01em}
   .contact p.lede{color:var(--ink-soft);max-width:560px;margin:0 0 28px;font-size:17.5px}
   .contact-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-  .copied{font-size:14px;font-weight:700;color:#2e9e5b;opacity:0;transition:opacity .25s ease}
-  .copied.show{opacity:1}
   .socials{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
   .socials a{
     display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:9px 16px;
@@ -467,6 +474,46 @@
   .foot-links{display:flex;gap:20px}
   .foot-links a{text-decoration:none;font-weight:600;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
   .foot-links a:hover{color:var(--accent-ink)}
+  .foot-nav{display:flex;flex-wrap:wrap;gap:6px 8px;padding:20px 0 4px}
+  .foot-nav a{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14.5px;font-weight:700;color:var(--ink)}
+  .foot-nav a:hover{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}
+  .foot-nav a.foot-privacy{border-color:var(--accent);color:var(--accent-ink)}
+  @media (max-width:640px){.foot-nav a{flex:1 1 42%;justify-content:center;text-align:center}}
+
+  /* ---------- about & privacy pages ---------- */
+  .about-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+  @media (max-width:900px){.about-grid{grid-template-columns:1fr}}
+  .about-lede{font-size:clamp(20px,2.6vw,26px);line-height:1.35;letter-spacing:-.01em;margin:0 0 18px;max-width:640px}
+  .about-lede .serif-i{color:var(--accent-ink)}
+  .about-body p{color:var(--ink-soft);margin:0 0 16px;font-size:16.5px;max-width:640px}
+  .about-body p strong{color:var(--ink)}
+  .about-body a{color:var(--accent-ink);font-weight:700;text-underline-offset:3px}
+  .fact-box{border:1.5px solid var(--line-strong);padding:22px 22px 8px;background:var(--bg)}
+  .fact-box h3{margin:0 0 14px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink)}
+  .fact-box dl{margin:0}
+  .fact-box dt{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin-top:14px}
+  .fact-box dt:first-of-type{margin-top:0}
+  .fact-box dd{margin:3px 0 0;font-size:15.5px;font-weight:600;line-height:1.45;color:var(--ink)}
+  .fact-box dd span{display:block;font-weight:500;color:var(--ink-soft);font-size:14.5px}
+  .about-builds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+  @media (max-width:900px){.about-builds{grid-template-columns:1fr}}
+  .about-build{border-top:2px solid var(--accent);padding-top:14px}
+  .about-build h3{margin:0 0 6px;font-size:17.5px;font-weight:800;letter-spacing:-.015em;line-height:1.25}
+  .about-build p{margin:0;color:var(--ink-soft);font-size:14.5px;line-height:1.55}
+  .about-build .about-tag{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:6px}
+  .policy-wrap{max-width:760px}
+  .policy-updated{font-size:13.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 20px}
+  .policy-wrap h3{font-size:20px;font-weight:800;letter-spacing:-.015em;margin:30px 0 8px;line-height:1.25}
+  .policy-wrap h3:first-of-type{margin-top:6px}
+  .policy-wrap p,.policy-wrap li{color:var(--ink-soft);font-size:16.5px;line-height:1.65}
+  .policy-wrap p{margin:0 0 14px}
+  .policy-wrap ul{margin:0 0 14px;padding-left:22px}
+  .policy-wrap li{margin-bottom:7px}
+  .policy-wrap strong{color:var(--ink)}
+  .policy-wrap a{color:var(--accent-ink);font-weight:700;text-underline-offset:3px;overflow-wrap:anywhere}
+  .policy-callout{border:1.5px solid var(--accent);background:var(--accent-soft);padding:18px 20px;margin:18px 0 6px}
+  .policy-callout p{margin:0;color:var(--ink);font-size:16px}
+  .policy-callout a{font-weight:800}
 
   /* ---------- lightbox ---------- */
   dialog#lightbox{
@@ -515,6 +562,58 @@
   .pre-bar span{display:block;height:100%;width:0%;background:var(--accent);transition:width .25s ease}
   .pre-pct{font-size:12.5px;font-weight:700;color:var(--ink-faint);letter-spacing:.1em}
 
+  /* ---------- scroll progress ---------- */
+  #scrollProgress{
+    position:fixed;top:0;left:0;height:3px;width:0%;
+    background:var(--accent);z-index:120;pointer-events:none;
+  }
+
+  /* ---------- hero slow zoom ---------- */
+  .hero-photo .img-wrap{overflow:hidden;line-height:0}
+  .hero-photo .img-wrap img{will-change:transform;animation:heroZoom 18s ease-in-out infinite alternate}
+  @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+
+  /* ---------- projects: lift, stack tags, try-live ---------- */
+  .project{transition:background .2s ease,transform .25s ease,box-shadow .25s ease}
+  .project:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .project-title-link{text-decoration:none;color:inherit}
+  .project-title-link:hover{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+  .stack-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .stack-tag{
+    font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+    padding:4px 9px;border:1px solid var(--line);border-radius:999px;color:var(--ink-soft);background:var(--bg);
+    line-height:1.4;white-space:nowrap;
+  }
+  .try-live{
+    display:inline-flex;align-items:center;gap:7px;margin-top:14px;min-height:38px;padding:8px 16px;
+    font-size:13.5px;font-weight:700;letter-spacing:.02em;text-decoration:none;
+    border:1.5px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--bg);
+    transition:background .15s ease,border-color .15s ease,color .15s ease,transform .15s ease;
+  }
+  .try-live:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .try-live:active{transform:scale(.97)}
+  .project-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+
+  /* ---------- press / in the news ---------- */
+  .press-lede{color:var(--ink-soft);font-size:16.5px;max-width:640px;margin:-8px 0 26px}
+  .press-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:760px){.press-grid{grid-template-columns:1fr}}
+  .press-card{
+    margin:0;background:var(--photo-frame);border:1px solid var(--line);padding:12px;cursor:pointer;
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .press-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .press-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border:1px solid var(--line)}
+  .press-card figcaption{padding:14px 4px 4px}
+  .press-badge{
+    display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent-ink);background:var(--accent-soft);border:1px solid var(--line);padding:4px 9px;border-radius:999px;margin-bottom:9px;
+  }
+  .press-card figcaption b{color:var(--ink);font-size:16px;display:block;line-height:1.35}
+  .press-card figcaption span{color:var(--ink-soft);font-size:14px;display:block;margin-top:3px;line-height:1.5}
+  .press-card figcaption span.press-badge{display:inline-flex;margin-top:0;color:var(--accent-ink);font-size:11.5px;line-height:1.4}
+  .press-card figcaption span.press-view{margin-top:10px;font-size:13px;font-weight:700;color:var(--accent-ink);letter-spacing:.06em;text-transform:uppercase}
+
   /* ---------- loading: image shimmer + fade-in (classes added by JS only) ---------- */
   img.img-load{
     opacity:0;
@@ -524,9 +623,164 @@
   }
   img.img-load.img-done{opacity:1;animation:none;background:none}
   @keyframes img-shimmer{from{background-position:130% 0}to{background-position:-90% 0}}
+  /* hero keeps its slow zoom after the load shimmer finishes */
+  .hero-photo .img-wrap img.img-done{animation:heroZoom 18s ease-in-out infinite alternate}
+
+  /* ===== v8 upgrades: reveal, parallax, glow, timeline, filters, carousel, floating, mobile ===== */
+  html,body{overflow-x:hidden;max-width:100%}
+  body{position:relative}
+  #mouseGlow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(180,83,9,.14) 0%,rgba(180,83,9,.05) 40%,transparent 70%);transform:translate(-50%,-50%);left:0;top:0;opacity:0;transition:opacity .4s}
+  @media (prefers-color-scheme:dark){#mouseGlow{background:radial-gradient(circle,rgba(237,169,60,.12) 0%,transparent 70%)}}
+  @media (hover:none),(pointer:coarse){#mouseGlow{display:none}}
+  /* reveal - only hidden when JS adds .js-reveal to html */
+  /* Scroll animation: content is visible by default (never gated); entering the viewport plays a one-shot fade/slide. */
+  .reveal.revealed{animation:revealIn .7s cubic-bezier(.22,1,.36,1) both}
+  @keyframes revealIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.reveal.revealed{animation:none!important}#mouseGlow{display:none}}
+  /* hero parallax wrapper */
+  .hero-photo{will-change:transform}
+  /* lang toggle */
+  .lang-toggle{display:inline-flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+  .lang-toggle button{min-height:40px;padding:8px 14px;border:1.5px solid var(--line);background:transparent;color:var(--ink-soft);font:inherit;font-size:13.5px;font-weight:700;border-radius:999px;cursor:pointer}
+  .lang-toggle button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  /* hamburger */
+  .menu-btn{display:none;width:48px;height:48px;border:1.5px solid var(--line-strong);background:transparent;color:var(--ink);border-radius:4px;cursor:pointer;font-size:22px;line-height:1;align-items:center;justify-content:center;flex:none}
+  /* timeline */
+  .timeline{position:relative;padding-left:8px}
+  .tl-track{position:absolute;left:19px;top:8px;bottom:8px;width:3px;background:var(--line);border-radius:99px;overflow:hidden}
+  .tl-fill{width:100%;height:0%;background:var(--accent);transition:height .15s linear}
+  .chapter{position:relative;padding-left:6px}
+  .chapter::before{content:"";position:absolute;left:5px;top:30px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);z-index:2}
+  .tl-photo{width:100%;max-width:560px;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);margin-top:12px;border-radius:4px}
+  /* gallery filters */
+  .filter-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+  .filter-chips button{min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink-soft);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  .filter-chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .g-item{overflow:hidden}
+  .g-item .g-zoom{overflow:hidden;line-height:0}
+  .g-item img{transition:transform .5s ease}
+  .g-item:hover img,.g-item:focus-within img{transform:scale(1.06)}
+  .g-item figcaption{transition:transform .35s ease,opacity .35s ease}
+  .g-item:hover figcaption{transform:translateY(-3px)}
+  .g-item.is-hidden{display:none!important}
+  .gallery-count{font-size:14px;color:var(--ink-faint);margin:-8px 0 16px;font-weight:600}
+  /* cert carousel */
+  .cert-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:20px}
+  .cert-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line-strong);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+  .cert-nav button:hover{background:var(--ink);color:var(--bg)}
+  .certs{display:flex!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:6px 2px 16px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .certs .cert{flex:0 0 calc(33.333% - 12px);scroll-snap-align:start;min-width:280px}
+  @media(max-width:900px){.certs .cert{flex-basis:72vw;min-width:0}}
+  @media(max-width:560px){.certs .cert{flex-basis:86vw}}
+  .cert{transition:transform .3s ease,box-shadow .3s ease}
+  .cert:hover{transform:translateY(-6px) rotate(-.4deg)}
+  /* floating */
+  .float-stack{position:fixed;right:16px;bottom:16px;z-index:90;display:flex;flex-direction:column;gap:10px;align-items:end}
+  .wa-float{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#052e16;font-weight:800;font-size:14.5px;text-decoration:none;padding:12px 16px;min-height:52px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.22)}
+  .wa-float svg{width:22px;height:22px;flex:none}
+  .to-top{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line-strong);background:var(--ink);color:var(--bg);font-size:20px;cursor:pointer;opacity:1;pointer-events:auto;transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+  /* ===== MOBILE FIX 360-430px ===== */
+  @media(max-width:820px){
+    .menu-btn{display:inline-flex}
+    nav.main{display:none;order:3;width:100%;flex-direction:column;gap:2px;padding:8px 0 10px;overflow:visible}
+    nav.main.open{display:flex}
+    nav.main a{width:100%;min-height:48px;padding:12px 10px;font-size:16px;border-bottom:1px solid var(--line)}
+    .header-in{flex-wrap:wrap}
+  }
+  @media(max-width:640px){
+    body{font-size:16px}
+    .wrap{padding:0 16px}
+    section{padding-top:52px}
+    .sec-head{flex-wrap:wrap;gap:8px}
+    .sec-title{font-size:30px}
+    h1.hero-name{font-size:52px;line-height:.98}
+    .hero-line{font-size:23px}
+    .hero-bio{font-size:16.5px}
+    .hero-ctas .btn{width:100%;justify-content:center;min-height:52px}
+    .hero-photo{max-width:100%}
+    .hero-photo .frame{transform:none;padding:8px 8px 0}
+    .hero-photo figcaption{flex-direction:column;gap:2px}
+    .stats{grid-template-columns:1fr 1fr}
+    .project{padding:22px 4px}
+    .gallery{grid-template-columns:1fr!important}
+    .gallery .g-item{grid-column:span 1!important}
+    .gallery .g-item img{aspect-ratio:4/3!important;height:auto}
+    .gallery-more{grid-template-columns:1fr!important}
+    .gallery-more .g-item img{aspect-ratio:4/3}
+    .press-grid{grid-template-columns:1fr}
+    .videos{grid-template-columns:1fr!important}
+    .skills{grid-template-columns:1fr!important}
+    .story-grid{gap:20px}
+    .chapter{grid-template-columns:1fr;gap:6px;padding-left:28px}
+    .chapter .ch-num{font-size:20px}
+    .tl-track{left:8px}
+    .chapter::before{left:-20px;top:28px}
+    .timeline{padding-left:22px}
+    .tl-photo{aspect-ratio:4/3}
+    .contact-big{font-size:36px}
+    .contact-row .btn{width:100%;justify-content:center}
+    .socials a{flex:1 1 42%;justify-content:center;min-height:48px}
+    .foot-in{flex-direction:column;align-items:flex-start}
+    .wa-float span{display:none}
+    .wa-float{padding:14px;border-radius:50%;min-width:52px;justify-content:center}
+    .float-stack{right:12px;bottom:12px}
+    dialog#lightbox{max-width:96vw}
+    .cert-nav{justify-content:center}
+  }
+  @media(max-width:380px){h1.hero-name{font-size:46px}.brand .brand-name{font-size:15px}}
+
+  /* ===== v11: separate About / Privacy pages + production polish ===== */
+  [hidden]{display:none!important}
+  .page-view{animation:pageIn .55s var(--ease) both;min-height:60vh}
+  @keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .page-topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 0 0;flex-wrap:wrap}
+  .page-crumb{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+  .back-link{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;
+    border:1.5px solid var(--line-strong);border-radius:999px;text-decoration:none;
+    font-size:14.5px;font-weight:800;color:var(--ink);background:var(--surface);
+    transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease);
+  }
+  .back-link:hover{background:var(--ink);color:var(--bg);border-color:var(--ink);transform:translateX(-2px)}
+  .back-link:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .page-section{padding-top:clamp(28px,4vw,44px)}
+  .page-lede{font-size:clamp(19px,2.4vw,24px);line-height:1.45;color:var(--ink-soft);max-width:720px;margin:0 0 8px}
+  .page-lede strong{color:var(--ink)}
+  .page-foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:clamp(40px,6vw,64px);padding:24px 0 8px}
+  .page-foot-link{font-size:14.5px;font-weight:800;color:var(--accent-ink);text-decoration:none}
+  .page-foot-link:hover{text-decoration:underline;text-underline-offset:4px}
+  /* refined, professional motion & colour details */
+  body{background:linear-gradient(180deg,var(--bg) 0%,var(--bg) 60%,var(--bg-raised) 160%)}
+  header{box-shadow:0 1px 0 rgba(25,25,20,.02)}
+  nav.main a{position:relative;transition:color .2s var(--ease)}
+  nav.main a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+  nav.main a:hover::after,nav.main a.active::after{transform:scaleX(1)}
+  .btn{transition:transform .2s var(--ease),background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease)}
+  .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+  .sec-head{position:relative}
+  .sec-head::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:56px;background:var(--accent)}
+  .video-card,.press-card,.cert{box-shadow:0 1px 3px rgba(25,25,20,.05)}
+  .video-card{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+  .video-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .socials a{transition:border-color .2s var(--ease),background .2s var(--ease),transform .2s var(--ease)}
+  .socials a:hover{transform:translateY(-2px)}
+  .skill li{transition:color .2s var(--ease),padding-left .2s var(--ease)}
+  .skill li:hover{color:var(--ink);padding-left:6px}
+  .award{transition:background .25s var(--ease)}
+  .award:hover{background:var(--accent-soft)}
+  .fact-box{box-shadow:var(--shadow-sm);border-radius:6px}
+  .policy-callout{border-radius:6px}
+  .policy-wrap h3{scroll-margin-top:96px}
+  @media (prefers-reduced-motion:reduce){.page-view{animation:none!important}}
+  @media(max-width:640px){.page-topbar{padding-top:18px}.page-crumb{display:none}}
+
 </style>
 </head>
 <body>
+
+<div id="scrollProgress" aria-hidden="true"></div>
+<div id="mouseGlow" aria-hidden="true"></div>
 
 <div id="preloader" role="status" aria-label="Loading Dhananjay Misal's portfolio">
   <div class="pre-inner">
@@ -546,10 +800,12 @@
       <span class="brand-name">Dhananjay Misal</span>
       <span class="brand-role">Founder, Arjuna</span>
     </a>
-    <nav class="main" aria-label="Sections">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="Sections">
       <a href="#work" data-spy="work">Work</a>
       <a href="#story" data-spy="story">Story</a>
       <a href="#recognition" data-spy="recognition">Recognition</a>
+      <a href="#press" data-spy="press">In the News</a>
       <a href="#gallery" data-spy="gallery">Gallery</a>
       <a href="#videos" data-spy="videos">Videos</a>
       <a href="#contact" data-spy="contact">Contact</a>
@@ -558,6 +814,7 @@
 </header>
 
 <main id="top">
+  <div id="view-home">
 
   <!-- ================= HERO ================= -->
   <div class="wrap hero">
@@ -565,7 +822,12 @@
       <div>
         <p class="hero-kicker"><span class="dot" aria-hidden="true"></span> Student innovator · Maharashtra, India</p>
         <h1 class="hero-name">Dhananjay<br />Misal</h1>
-        <p class="hero-line">I build technology that <span class="serif-i">teaches,</span> technology that <span class="serif-i">guides,</span> and technology that <span class="serif-i">cleans up after us.</span></p>
+        <p class="hero-line" id="heroLine">I build technology that <span class="serif-i">teaches,</span> technology that <span class="serif-i">guides,</span> and technology that <span class="serif-i">cleans up after us.</span></p>
+        <div class="lang-toggle" role="group" aria-label="Hero line language">
+          <button type="button" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+          <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+        </div>
         <p class="hero-bio">Founder of <strong>Arjuna</strong>, a free AI learning ecosystem for students. Before that: smart glasses that help blind people navigate, and an AI sanitation system for railway toilets — both recognised at <strong>IIT Delhi</strong>. I also mentor <strong>300+ students</strong> in AI, robotics and electronics at the Pravara Public School Atal Tinkering Lab.</p>
         <div class="hero-ctas">
           <a class="btn btn-solid" href="#work">See the work <span aria-hidden="true">↓</span></a>
@@ -574,19 +836,20 @@
       </div>
       <figure class="hero-photo reveal">
         <div class="frame">
-          <img src="assets/iit-delhi-runnerup.jpg" alt="Dhananjay Misal and his team on stage at IIT Delhi holding the 1st Runner-Up trophy and certificates for CleanSense AutoSan at the National Innovation Challenge" fetchpriority="high" decoding="async" />
+          <div class="img-wrap"><img src="assets/iit-delhi-runnerup.jpg" alt="Dhananjay Misal and his team on stage at IIT Delhi holding the 1st Runner-Up trophy and certificates for CleanSense AutoSan at the National Innovation Challenge" fetchpriority="high" decoding="async" /></div>
           <figcaption><span><b>Dhananjay Misal</b> · 1st Runner-Up at IIT Delhi with the team</span><span>IIT Delhi · National Innovation Challenge</span></figcaption>
         </div>
       </figure>
     </div>
 
-    <div class="stats reveal" role="list" aria-label="Highlights">
-      <div class="stat" role="listitem"><div class="num">300<em>+</em></div><div class="lbl">students mentored in AI, robotics &amp; electronics</div></div>
-      <div class="stat" role="listitem"><div class="num">Top 10</div><div class="lbl">best teams in India at IIT Delhi — Smart Glasses</div></div>
+    <div class="stats reveal" id="statsBar" role="list" aria-label="Highlights">
+      <div class="stat" role="listitem"><div class="num"><span class="count" data-target="300">300</span><em>+</em></div><div class="lbl">students mentored in AI, robotics &amp; electronics</div></div>
+      <div class="stat" role="listitem"><div class="num">Top <span class="count" data-target="10">10</span></div><div class="lbl">best teams in India at IIT Delhi — Smart Glasses</div></div>
       <div class="stat" role="listitem"><div class="num">1st <em>Runner-Up</em></div><div class="lbl">National Innovation Challenge, IIT Delhi — CleanSense AutoSan</div></div>
-      <div class="stat" role="listitem"><div class="num">12<em>+</em></div><div class="lbl">innovations designed and built since Class 9</div></div>
+      <div class="stat" role="listitem"><div class="num"><span class="count" data-target="12">12</span><em>+</em></div><div class="lbl">innovations designed and built since Class 9</div></div>
     </div>
   </div>
+
 
   <!-- ================= WORK ================= -->
   <section id="work" class="wrap">
@@ -596,31 +859,35 @@
       <p class="sec-note">Four builds that matter — an education platform, two national-stage hardware systems, and a mentorship network.</p>
     </div>
 
-    <a class="project reveal" href="https://arjunaedu.vercel.app" target="_blank" rel="noopener">
+    <div class="project reveal">
       <span class="idx">/ 01</span>
       <div class="p-main">
-        <h3>Arjuna — AI Learning Ecosystem</h3>
+        <h3><a class="project-title-link" href="https://arjunaedu.vercel.app" target="_blank" rel="noopener">Arjuna — AI Learning Ecosystem</a></h3>
         <div class="cat">EdTech · Artificial Intelligence</div>
       </div>
       <div class="p-body">
         <p class="desc">A free learning platform that makes AI, robotics, electronics, IoT and entrepreneurship accessible to every student — interactive Physics, Chemistry and Maths simulations you learn by playing with, guided project roadmaps and an AI tutor in English and Marathi.</p>
         <p class="impact">300+ students learning with zero-cost access to hands-on technology education.</p>
+        <div class="stack-tags" aria-label="Built with"><span class="stack-tag">React</span><span class="stack-tag">JavaScript</span><span class="stack-tag">Interactive Simulations</span><span class="stack-tag">AI Tutor</span></div>
+        <a class="try-live" href="https://arjunaedu.vercel.app" target="_blank" rel="noopener">Try it live <span aria-hidden="true">↗</span></a>
       </div>
       <span class="go" aria-hidden="true">↗</span>
-    </a>
+    </div>
 
-    <a class="project reveal" href="https://cleansenseautosan.in/" target="_blank" rel="noopener">
+    <div class="project reveal">
       <span class="idx">/ 02</span>
       <div class="p-main">
-        <h3>CleanSense AutoSan</h3>
+        <h3><a class="project-title-link" href="https://cleansenseautosan.in/" target="_blank" rel="noopener">CleanSense AutoSan</a></h3>
         <div class="cat">Smart Sanitation · IoT</div>
       </div>
       <div class="p-body">
         <p class="desc">An AI + IoT monitoring unit for railway and public toilets. It tracks water levels, odour intensity and cleaning intervals, and alerts maintenance staff automatically — before a facility becomes unusable.</p>
         <p class="impact">1st Runner-Up at IIT Delhi, for solving a real public-health problem.</p>
+        <div class="stack-tags" aria-label="Built with"><span class="stack-tag">IoT Sensors</span><span class="stack-tag">Embedded Systems</span><span class="stack-tag">AI Monitoring</span><span class="stack-tag">Alerts</span></div>
+        <a class="try-live" href="https://cleansenseautosan.in/" target="_blank" rel="noopener">Try it live <span aria-hidden="true">↗</span></a>
       </div>
       <span class="go" aria-hidden="true">↗</span>
-    </a>
+    </div>
 
     <div class="project reveal">
       <span class="idx">/ 03</span>
@@ -631,6 +898,8 @@
       <div class="p-body">
         <p class="desc">Wearable glasses that combine ultrasonic distance sensing with computer-vision object detection and audio feedback, so blind and visually impaired people can sense obstacles and navigate independently.</p>
         <p class="impact">Selected among the Top 10 teams in India, from thousands of national entries.</p>
+        <div class="stack-tags" aria-label="Built with"><span class="stack-tag">Computer Vision</span><span class="stack-tag">Ultrasonic Sensors</span><span class="stack-tag">Embedded AI</span><span class="stack-tag">Audio Feedback</span></div>
+        <a class="try-live" href="#videos">Watch the demo <span aria-hidden="true">↓</span></a>
       </div>
       <span class="go static" aria-hidden="true">—</span>
     </div>
@@ -644,6 +913,7 @@
       <div class="p-body">
         <p class="desc">A hands-on workshop programme run from the Pravara Public School ATL Lab that walks middle- and high-school students through their first circuit, first line of code and first competition — including INSPIRE MANAK and regional science fairs.</p>
         <p class="impact">300+ students guided to build, code and compete nationally.</p>
+        <div class="stack-tags" aria-label="Focus areas"><span class="stack-tag">Workshops</span><span class="stack-tag">Robotics</span><span class="stack-tag">Electronics</span><span class="stack-tag">Mentoring</span></div>
       </div>
       <span class="go static" aria-hidden="true">—</span>
     </div>
@@ -665,12 +935,14 @@
           <figcaption>The first robot — built with teammates at Pravara Public School, Pravaranagar.</figcaption>
         </figure>
       </div>
-      <div>
+      <div class="timeline" id="journeyTimeline">
+        <div class="tl-track" aria-hidden="true"><div class="tl-fill" id="tlFill"></div></div>
         <article class="chapter reveal">
           <span class="ch-num">i.</span>
           <div>
             <h3>Where it all began</h3>
             <p class="ch-sub">Class 9, and a lab that changed everything</p>
+            <img class="tl-photo" src="assets/classmates.jpg" alt="Dhananjay with classmates in a classroom at Pravara Public School in Class 9" loading="lazy" />
             <p>In Class 9 I fell for artificial intelligence, robotics, electronics and programming all at once. Joining the Pravara Public School Atal Tinkering Lab turned that fascination into a daily habit of experimenting, failing, improving and learning.</p>
           </div>
         </article>
@@ -679,6 +951,7 @@
           <div>
             <h3>Learning by building</h3>
             <p class="ch-sub">Hands-on mastery across emerging tech</p>
+            <img class="tl-photo" src="assets/first-robot.jpg" alt="Dhananjay and teammates with their first humanoid robot at Pravara Public School" loading="lazy" />
             <p>Robots, drones, brain-sensing headsets, automation systems — every project taught a new discipline. The first humanoid robot, built with my school team, proved that students from a rural school could build serious technology.</p>
           </div>
         </article>
@@ -687,6 +960,7 @@
           <div>
             <h3>The first national stage</h3>
             <p class="ch-sub">Smart Glasses at IIT Delhi</p>
+            <img class="tl-photo" src="assets/iit-delhi-stage.jpg" alt="Dhananjay and teammates on stage at IIT Delhi League finals" loading="lazy" />
             <p>Our smart glasses for the visually impaired were selected among the Top 10 best teams in India at IIT Delhi — chosen from thousands of entries nationwide. It was the moment building stopped being a hobby and became a responsibility.</p>
           </div>
         </article>
@@ -695,6 +969,7 @@
           <div>
             <h3>Becoming a mentor</h3>
             <p class="ch-sub">Empowering 300+ students across schools</p>
+            <img class="tl-photo" src="assets/guiding-students.jpg" alt="Dhananjay guiding students through project exhibits" loading="lazy" />
             <p>Success is only useful if it multiplies. I began running structured workshops at the ATL Lab — guiding 300+ students to build their first circuits, train their first AI models and compete at district, state and national level, including INSPIRE MANAK.</p>
           </div>
         </article>
@@ -703,6 +978,7 @@
           <div>
             <h3>CleanSense, and a return to IIT Delhi</h3>
             <p class="ch-sub">1st Runner-Up, National Innovation Challenge</p>
+            <img class="tl-photo" src="assets/iit-delhi-runnerup.jpg" alt="Dhananjay and team on stage at IIT Delhi with 1st Runner-Up trophy for CleanSense AutoSan" loading="lazy" />
             <p>CleanSense AutoSan took on a problem nobody glamorous wanted: dirty railway toilets. The AI + IoT sanitation monitor finished 1st Runner-Up at IIT Delhi — and earned a place at COEP's Ideas to Implementation (I2I) entrepreneurship competition in Pune, pitching to investors and industry mentors.</p>
           </div>
         </article>
@@ -711,6 +987,7 @@
           <div>
             <h3>Building Arjuna</h3>
             <p class="ch-sub">Democratising AI &amp; technology education</p>
+            <img class="tl-photo" src="assets/drone.jpg" alt="Workbench at the ATL Lab building a drone system — the hands-on learning behind Arjuna" loading="lazy" />
             <p>Arjuna brings everything together: free, interactive, play-first learning in AI and PCM subjects for Class 9–12, JEE and MHT-CET students — the resource I wished existed when I started. The journey continues: technology that improves human lives, built by the students it serves.</p>
           </div>
         </article>
@@ -757,7 +1034,8 @@
       <span class="venue">NIBE Pvt Ltd</span>
     </div>
 
-    <div class="certs">
+    <div class="cert-nav" aria-label="Certificate carousel controls"><button type="button" id="certPrev" aria-label="Previous certificates">←</button><button type="button" id="certNext" aria-label="Next certificates">→</button></div>
+    <div class="certs" id="certTrack">
       <button class="cert reveal" type="button" data-cert="assets/cert-imun.png" data-title="International Delegate Certificate" data-sub="International Model United Nations · IMUN Online Conference 265.0 · May 2025">
         <img src="assets/cert-imun.png" alt="IMUN certificate of appreciation awarded to Dhananjay Dattu Misal as a delegate" loading="lazy" />
         <span class="c-body" style="display:block">
@@ -881,153 +1159,192 @@
     </div>
   </section>
 
+  <!-- ================= IN THE NEWS / PRESS ================= -->
+  <section id="press" class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04</span>
+      <h2 class="sec-title">In the News</h2>
+      <p class="sec-note">Featured press coverage — the real newspaper clippings, as published.</p>
+    </div>
+    <p class="press-lede reveal">The work has been featured in <strong>Sakal</strong>, the Marathi newspaper. These are the actual clipping photographs from the coverage — tap either one to read it full-size.</p>
+    <div class="press-grid">
+      <figure class="press-card reveal g-open" data-full="assets/news-sakal-1.jpg" data-title="In the papers" data-sub="Sakal covers the team's achievement">
+        <img src="assets/news-sakal-1.jpg" alt="Sakal newspaper clipping in Marathi about Dhananjay and his team's achievement, with a team photograph" loading="lazy" />
+        <figcaption>
+          <span class="press-badge">Sakal · Featured press coverage</span>
+          <b>In the papers</b>
+          <span>Sakal covers the team's achievement — newspaper clipping with the team photograph, as published.</span>
+          <span class="press-view">View clipping ↗</span>
+        </figcaption>
+      </figure>
+      <figure class="press-card reveal g-open" data-full="assets/news-sakal-2.jpg" data-title="Press" data-sub="A Sakal clipping on the innovation run">
+        <img src="assets/news-sakal-2.jpg" alt="Sakal newspaper article in Marathi about the students' innovation success, with a group photograph" loading="lazy" />
+        <figcaption>
+          <span class="press-badge">Sakal · Featured press coverage</span>
+          <b>Press coverage</b>
+          <span>Another Sakal clipping on the innovation run — newspaper article with a group photograph, as published.</span>
+          <span class="press-view">View clipping ↗</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ================= GALLERY ================= -->
   <section id="gallery" class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">04</span>
+      <span class="sec-num">05</span>
       <h2 class="sec-title">In the field</h2>
       <p class="sec-note">Real moments — the lab, the stage, and the work in between. No stock photos.</p>
     </div>
+    
+    <div class="filter-chips" role="group" aria-label="Filter gallery photos">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="iit" aria-pressed="false">IIT Delhi</button>
+      <button type="button" data-filter="atl" aria-pressed="false">ATL Lab</button>
+      <button type="button" data-filter="projects" aria-pressed="false">Projects</button>
+      <button type="button" data-filter="news" aria-pressed="false">News</button>
+    </div>
+    <p class="gallery-count" id="galleryCount" aria-live="polite"></p>
     <div class="gallery">
-      <figure class="g-item g-a reveal g-open" data-full="assets/drone.jpg" data-title="The workbench" data-sub="Building a surveillance drone system at the ATL Lab">
+      <figure class="g-item g-a reveal g-open" data-full="assets/drone.jpg" data-cat="projects atl" data-title="The workbench" data-sub="Building a surveillance drone system at the ATL Lab">
         <img src="assets/drone.jpg" alt="Workbench at the ATL Lab with a surveillance drone build, Raspberry Pi and code on screen" loading="lazy" />
         <figcaption><b>The workbench.</b> Building a surveillance drone system — hardware on the desk, code on the screen.</figcaption>
       </figure>
-      <figure class="g-item g-b reveal g-open" data-full="assets/annual-day.jpg" data-title="Felicitation" data-sub="Pravara Public School annual day">
+      <figure class="g-item g-b reveal g-open" data-full="assets/annual-day.jpg" data-cat="atl" data-title="Felicitation" data-sub="Pravara Public School annual day">
         <img src="assets/annual-day.jpg" alt="Dhananjay receiving a trophy and certificate on stage at Pravara Public School annual day" loading="lazy" />
         <figcaption><b>Felicitation.</b> Receiving honours on stage at Pravara Public School's annual day.</figcaption>
       </figure>
-      <figure class="g-item g-c reveal g-open" data-full="assets/brain-sensing.jpg" data-title="Brain-sensing tech" data-sub="Experimenting with an EEG headset">
+      <figure class="g-item g-c reveal g-open" data-full="assets/brain-sensing.jpg" data-cat="projects" data-title="Brain-sensing tech" data-sub="Experimenting with an EEG headset">
         <img src="assets/brain-sensing.jpg" alt="Dhananjay wearing a brain-sensing EEG headset during an experiment" loading="lazy" />
         <figcaption><b>Brain-sensing tech.</b> Experimenting with an EEG headset.</figcaption>
       </figure>
-      <figure class="g-item g-d reveal g-open" data-full="assets/telescope.jpg" data-title="Astronomy" data-sub="A telescope session at the PPS ATL Lab">
+      <figure class="g-item g-d reveal g-open" data-full="assets/telescope.jpg" data-cat="atl" data-title="Astronomy" data-sub="A telescope session at the PPS ATL Lab">
         <img src="assets/telescope.jpg" alt="Dhananjay with a telescope during an astronomy session at the ATL Lab" loading="lazy" />
         <figcaption><b>Astronomy.</b> A telescope session at the PPS ATL Lab.</figcaption>
       </figure>
-      <figure class="g-item g-e reveal g-open" data-full="assets/portrait-alt.jpg" data-title="On exhibit" data-sub="Presenting a working model at an innovation exhibition">
+      <figure class="g-item g-e reveal g-open" data-full="assets/portrait-alt.jpg" data-cat="projects" data-title="On exhibit" data-sub="Presenting a working model at an innovation exhibition">
         <img src="assets/portrait-alt.jpg" alt="Dhananjay presenting a solar smart-road innovation model at an exhibition" loading="lazy" />
         <figcaption><b>On exhibit.</b> Presenting a working model at an innovation exhibition.</figcaption>
       </figure>
-      <figure class="g-item g-f reveal g-open" data-full="assets/first-robot.jpg" data-title="Where it started" data-sub="The first humanoid robot — Pravara Public School, Pravaranagar">
+      <figure class="g-item g-f reveal g-open" data-full="assets/first-robot.jpg" data-cat="atl projects" data-title="Where it started" data-sub="The first humanoid robot — Pravara Public School, Pravaranagar">
         <img src="assets/first-robot.jpg" alt="Students and teachers of Pravara Public School standing with their first humanoid robot" loading="lazy" />
         <figcaption><b>Where it started.</b> The first humanoid robot, with the teachers and teammates who made it possible — Pravara Public School, Pravaranagar.</figcaption>
       </figure>
     </div>
     <div class="gallery-more">
-      <figure class="g-item reveal g-open" data-full="assets/iit-delhi-runnerup.jpg" data-title="The Runner-Up moment" data-sub="IIT Delhi — CleanSense AutoSan">
+      <figure class="g-item reveal g-open" data-full="assets/iit-delhi-runnerup.jpg" data-cat="iit" data-title="The Runner-Up moment" data-sub="IIT Delhi — CleanSense AutoSan">
         <img src="assets/iit-delhi-runnerup.jpg" alt="Dhananjay and his team on stage at IIT Delhi holding the 1st Runner-Up trophy and certificates for CleanSense AutoSan" loading="lazy" />
         <figcaption><b>The Runner-Up moment.</b> On stage at IIT Delhi with the CleanSense AutoSan trophy.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/iit-delhi-cert.jpg" data-title="IIT Delhi, again" data-sub="Receiving the certificate on the national stage">
+      <figure class="g-item reveal g-open" data-full="assets/iit-delhi-cert.jpg" data-cat="iit" data-title="IIT Delhi, again" data-sub="Receiving the certificate on the national stage">
         <img src="assets/iit-delhi-cert.jpg" alt="Dhananjay on stage at IIT Delhi holding his certificate" loading="lazy" />
         <figcaption><b>IIT Delhi, again.</b> Receiving the certificate on the national stage.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/iit-delhi-stage.jpg" data-title="On stage" data-sub="With the team at the League finals, IIT Delhi">
+      <figure class="g-item reveal g-open" data-full="assets/iit-delhi-stage.jpg" data-cat="iit" data-title="On stage" data-sub="With the team at the League finals, IIT Delhi">
         <img src="assets/iit-delhi-stage.jpg" alt="Dhananjay and teammates on stage with organisers at the League finals at IIT Delhi, holding certificates" loading="lazy" />
         <figcaption><b>On stage.</b> With the team and organisers at the League finals, IIT Delhi.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/felicitated-vikhe.jpg" data-title="Felicitation" data-sub="Pravara Rural Education Society">
+      <figure class="g-item reveal g-open" data-full="assets/felicitated-vikhe.jpg" data-cat="atl" data-title="Felicitation" data-sub="Pravara Rural Education Society">
         <img src="assets/felicitated-vikhe.jpg" alt="Dhananjay receiving a certificate from Dr Sushmita Vikhe and Shalini Tai Vikhe on stage" loading="lazy" />
         <figcaption><b>Felicitation.</b> Receiving honours from Dr Sushmita Vikhe and Shalini Tai Vikhe of Pravara Rural Education Society.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/felicitated-stage.jpg" data-title="The Pravara stage" data-sub="Group photograph at the felicitation ceremony">
+      <figure class="g-item reveal g-open" data-full="assets/felicitated-stage.jpg" data-cat="atl" data-title="The Pravara stage" data-sub="Group photograph at the felicitation ceremony">
         <img src="assets/felicitated-stage.jpg" alt="Group photograph on stage at the Pravara felicitation ceremony with students and dignitaries" loading="lazy" />
         <figcaption><b>The Pravara stage.</b> Group photograph at the felicitation ceremony.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/coep-pitch.jpg" data-title="The pitch" data-sub="COEP Pune — Ideas to Implementation">
+      <figure class="g-item reveal g-open" data-full="assets/coep-pitch.jpg" data-cat="projects" data-title="The pitch" data-sub="COEP Pune — Ideas to Implementation">
         <img src="assets/coep-pitch.jpg" alt="Dhananjay presenting his pitch to a room at COEP Pune during the I2I competition" loading="lazy" />
         <figcaption><b>The pitch.</b> Presenting at COEP Pune's Ideas to Implementation.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/coep-team.jpg" data-title="Team at COEP" data-sub="College of Engineering Pune">
+      <figure class="g-item reveal g-open" data-full="assets/coep-team.jpg" data-cat="projects" data-title="Team at COEP" data-sub="College of Engineering Pune">
         <img src="assets/coep-team.jpg" alt="Dhananjay and his team sitting on the steps in front of an I2I banner at COEP Pune" loading="lazy" />
         <figcaption><b>Team at COEP.</b> Outside the I2I venue, College of Engineering Pune.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/coep-group.jpg" data-title="The I2I cohort" data-sub="Group photograph at COEP Pune">
+      <figure class="g-item reveal g-open" data-full="assets/coep-group.jpg" data-cat="projects" data-title="The I2I cohort" data-sub="Group photograph at COEP Pune">
         <img src="assets/coep-group.jpg" alt="Large group photograph of I2I participants at COEP Pune" loading="lazy" />
         <figcaption><b>The I2I cohort.</b> Group photograph at COEP Pune.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/coep-mentors.jpg" data-title="Mentor hour" data-sub="In discussion with mentors at COEP">
+      <figure class="g-item reveal g-open" data-full="assets/coep-mentors.jpg" data-cat="projects" data-title="Mentor hour" data-sub="In discussion with mentors at COEP">
         <img src="assets/coep-mentors.jpg" alt="Dhananjay and teammates in discussion with mentors around a table at COEP" loading="lazy" />
         <figcaption><b>Mentor hour.</b> In discussion with industry mentors at COEP.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/coep-hall.jpg" data-title="New networks" data-sub="With fellow participants at COEP Pune">
+      <figure class="g-item reveal g-open" data-full="assets/coep-hall.jpg" data-cat="projects" data-title="New networks" data-sub="With fellow participants at COEP Pune">
         <img src="assets/coep-hall.jpg" alt="Dhananjay standing with fellow I2I participants in a hall at COEP Pune" loading="lazy" />
         <figcaption><b>New networks.</b> With fellow participants at COEP Pune.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/smart-glasses-exhibit.jpg" data-title="Smart glasses, exhibited" data-sub="The assistive-glasses display and its memento">
+      <figure class="g-item reveal g-open" data-full="assets/smart-glasses-exhibit.jpg" data-cat="projects iit" data-title="Smart glasses, exhibited" data-sub="The assistive-glasses display and its memento">
         <img src="assets/smart-glasses-exhibit.jpg" alt="Dhananjay holding a memento in front of his smart glasses and smart road exhibition display" loading="lazy" />
         <figcaption><b>Smart glasses, exhibited.</b> With the assistive-glasses display and its memento.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/highway-charging.jpg" data-title="Highway charging" data-sub="Presenting the on-highway EV charging model">
+      <figure class="g-item reveal g-open" data-full="assets/highway-charging.jpg" data-cat="projects" data-title="Highway charging" data-sub="Presenting the on-highway EV charging model">
         <img src="assets/highway-charging.jpg" alt="Dhananjay presenting his highway electric vehicle charging model to judges at an exhibition" loading="lazy" />
         <figcaption><b>Highway charging.</b> Presenting the on-highway EV charging model to judges.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/model-demo.jpg" data-title="Show, don't tell" data-sub="Demonstrating a working model to visitors">
+      <figure class="g-item reveal g-open" data-full="assets/model-demo.jpg" data-cat="projects" data-title="Show, don't tell" data-sub="Demonstrating a working model to visitors">
         <img src="assets/model-demo.jpg" alt="Dhananjay demonstrating a working model to visitors at an exhibition" loading="lazy" />
         <figcaption><b>Show, don't tell.</b> Demonstrating a working model to visitors.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/ganesha-aarti.jpg" data-title="Ganesha Auto Aarti Player" data-sub="A small automation for a daily ritual">
+      <figure class="g-item reveal g-open" data-full="assets/ganesha-aarti.jpg" data-cat="projects" data-title="Ganesha Auto Aarti Player" data-sub="A small automation for a daily ritual">
         <img src="assets/ganesha-aarti.jpg" alt="The Ganesha auto aarti player device on a desk next to a laptop" loading="lazy" />
         <figcaption><b>Ganesha Auto Aarti Player.</b> A small automation built for a daily ritual.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/inspire-session.jpg" data-title="INSPIRE MANAK session" data-sub="Addressing a hall of students">
+      <figure class="g-item reveal g-open" data-full="assets/inspire-session.jpg" data-cat="atl" data-title="INSPIRE MANAK session" data-sub="Addressing a hall of students">
         <img src="assets/inspire-session.jpg" alt="Dhananjay addressing a hall full of students during a session on INSPIRE MANAK" loading="lazy" />
         <figcaption><b>INSPIRE MANAK session.</b> Addressing a hall of students on building for the national scheme.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/guiding-students.jpg" data-title="Guiding hands" data-sub="Walking students through their exhibits">
+      <figure class="g-item reveal g-open" data-full="assets/guiding-students.jpg" data-cat="atl" data-title="Guiding hands" data-sub="Walking students through their exhibits">
         <img src="assets/guiding-students.jpg" alt="Dhananjay guiding students through project exhibits at a science exhibition" loading="lazy" />
         <figcaption><b>Guiding hands.</b> Walking students through their exhibits.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/making-rocket.jpg" data-title="Rocket day" data-sub="Building model rockets with students">
+      <figure class="g-item reveal g-open" data-full="assets/making-rocket.jpg" data-cat="atl" data-title="Rocket day" data-sub="Building model rockets with students">
         <img src="assets/making-rocket.jpg" alt="Students building model rockets in a classroom at the ATL Lab" loading="lazy" />
         <figcaption><b>Rocket day.</b> Building model rockets with students at the ATL Lab.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/atl-community-day.jpg" data-title="ATL Community Day" data-sub="Pravara Public School · 2024–25">
+      <figure class="g-item reveal g-open" data-full="assets/atl-community-day.jpg" data-cat="atl" data-title="ATL Community Day" data-sub="Pravara Public School · 2024–25">
         <img src="assets/atl-community-day.jpg" alt="Chalkboard decorated for the ATL Community Day celebration 2024-25 at Pravara Public School Pravaranagar" loading="lazy" />
         <figcaption><b>ATL Community Day.</b> The 2024–25 celebration board at Pravara Public School.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/classmates.jpg" data-title="The home crowd" data-sub="With classmates at Pravara Public School">
+      <figure class="g-item reveal g-open" data-full="assets/classmates.jpg" data-cat="atl" data-title="The home crowd" data-sub="With classmates at Pravara Public School">
         <img src="assets/classmates.jpg" alt="Selfie of Dhananjay with classmates in a classroom at Pravara Public School" loading="lazy" />
         <figcaption><b>The home crowd.</b> With classmates at Pravara Public School.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/team-road.jpg" data-title="On the road" data-sub="Travelling with the team for a competition">
+      <figure class="g-item reveal g-open" data-full="assets/team-road.jpg" data-cat="atl" data-title="On the road" data-sub="Travelling with the team for a competition">
         <img src="assets/team-road.jpg" alt="Dhananjay standing with teammates in school uniform outside a building while travelling for a competition" loading="lazy" />
         <figcaption><b>On the road.</b> Travelling with the team for a competition.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/district-level.jpg" data-title="District level" data-sub="Selected onward, with the team">
+      <figure class="g-item reveal g-open" data-full="assets/district-level.jpg" data-cat="atl" data-title="District level" data-sub="Selected onward, with the team">
         <img src="assets/district-level.jpg" alt="Selfie of Dhananjay with his team at the district level competition" loading="lazy" />
         <figcaption><b>District level.</b> Selected onward — with the team that made it happen.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/inspire-state-build.jpg" data-title="State-level build" data-sub="The INSPIRE MANAK project that reached the state round">
+      <figure class="g-item reveal g-open" data-full="assets/inspire-state-build.jpg" data-cat="projects atl" data-title="State-level build" data-sub="The INSPIRE MANAK project that reached the state round">
         <img src="assets/inspire-state-build.jpg" alt="Close-up of the electronics and sensor build of the INSPIRE MANAK project that reached the state level" loading="lazy" />
         <figcaption><b>State-level build.</b> The INSPIRE MANAK project that reached the state round.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/first-imun.jpg" data-title="First IMUN" data-sub="Committee sessions, attended online">
+      <figure class="g-item reveal g-open" data-full="assets/first-imun.jpg" data-cat="projects" data-title="First IMUN" data-sub="Committee sessions, attended online">
         <img src="assets/first-imun.jpg" alt="Screen showing Dhananjay attending his first International Model United Nations conference online" loading="lazy" />
         <figcaption><b>First IMUN.</b> Committee sessions, attended online.</figcaption>
       </figure>
-      <figure class="g-item doc reveal g-open" data-full="assets/speaker-poster.jpg" data-title="Speaker invite" data-sub="Online Investors &amp; Founders Meet">
+      <figure class="g-item doc reveal g-open" data-full="assets/speaker-poster.jpg" data-cat="news projects" data-title="Speaker invite" data-sub="Online Investors &amp; Founders Meet">
         <img src="assets/speaker-poster.jpg" alt="Poster for the Online Investors and Founders Meet naming Dhananjay Misal as a speaker" loading="lazy" />
         <figcaption><b>Speaker invite.</b> Poster for the Online Investors &amp; Founders Meet.</figcaption>
       </figure>
-      <figure class="g-item doc reveal g-open" data-full="assets/news-sakal-1.jpg" data-title="In the papers" data-sub="Sakal covers the team's achievement">
+      <figure class="g-item doc reveal g-open" data-full="assets/news-sakal-1.jpg" data-cat="news" data-title="In the papers" data-sub="Sakal covers the team's achievement">
         <img src="assets/news-sakal-1.jpg" alt="Sakal newspaper clipping in Marathi about Dhananjay and his team's achievement, with a team photograph" loading="lazy" />
         <figcaption><b>In the papers.</b> Sakal covers the team's achievement.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/news-sakal-2.jpg" data-title="Press" data-sub="A Sakal clipping on the innovation run">
+      <figure class="g-item reveal g-open" data-full="assets/news-sakal-2.jpg" data-cat="news" data-title="Press" data-sub="A Sakal clipping on the innovation run">
         <img src="assets/news-sakal-2.jpg" alt="Sakal newspaper article in Marathi about the students' innovation success, with a group photograph" loading="lazy" />
         <figcaption><b>Press.</b> Another Sakal clipping on the innovation run.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/varroc-visit.jpg" data-title="Inside Varroc" data-sub="Industrial visit to the plant floor">
+      <figure class="g-item reveal g-open" data-full="assets/varroc-visit.jpg" data-cat="projects" data-title="Inside Varroc" data-sub="Industrial visit to the plant floor">
         <img src="assets/varroc-visit.jpg" alt="Dhananjay and fellow students in safety gear on the factory floor during an industrial visit to Varroc" loading="lazy" />
         <figcaption><b>Inside Varroc.</b> On the plant floor during the industrial visit.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/cert-desk.jpg" data-title="The printed stack" data-sub="Certificates on the desk — and a NASA Artemis II boarding pass">
+      <figure class="g-item reveal g-open" data-full="assets/cert-desk.jpg" data-cat="news atl" data-title="The printed stack" data-sub="Certificates on the desk — and a NASA Artemis II boarding pass">
         <img src="assets/cert-desk.jpg" alt="Printed certificates spread on a desk, including a NASA Artemis II boarding pass in Dhananjay Misal's name" loading="lazy" />
         <figcaption><b>The printed stack.</b> Certificates on the desk — including a NASA Artemis II boarding pass in his name.</figcaption>
       </figure>
-      <figure class="g-item reveal g-open" data-full="assets/portrait-studio.jpg" data-title="Studio portrait" data-sub="The formal one, for the record">
+      <figure class="g-item reveal g-open" data-full="assets/portrait-studio.jpg" data-cat="atl" data-title="Studio portrait" data-sub="The formal one, for the record">
         <img src="assets/portrait-studio.jpg" alt="Black and white studio portrait of Dhananjay Misal in a suit" loading="lazy" />
         <figcaption><b>Studio portrait.</b> The formal one, for the record.</figcaption>
       </figure>
@@ -1037,7 +1354,7 @@
   <!-- ================= VIDEOS ================= -->
   <section id="videos" class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">05</span>
+      <span class="sec-num">06</span>
       <h2 class="sec-title">On video</h2>
       <p class="sec-note">Real footage — the demos, the launches and the felicitations. Press play.</p>
     </div>
@@ -1080,7 +1397,7 @@
   <!-- ================= SKILLS ================= -->
   <section id="skills" class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">06</span>
+      <span class="sec-num">07</span>
       <h2 class="sec-title">What I work with</h2>
       <p class="sec-note">Picked up the only way that sticks — by shipping real projects with each of them.</p>
     </div>
@@ -1127,16 +1444,14 @@
   <!-- ================= CONTACT ================= -->
   <section id="contact" class="wrap contact">
     <div class="sec-head reveal">
-      <span class="sec-num">07</span>
+      <span class="sec-num">08</span>
       <h2 class="sec-title">Contact</h2>
     </div>
     <h2 class="contact-big reveal">Let's build what <span class="serif-i">India needs</span> next.</h2>
     <p class="lede reveal">Working on something in education, assistive tech or grassroots innovation — or want a workshop for your school? My inbox is open.</p>
     <div class="contact-row reveal">
       <a class="btn btn-solid" href="mailto:misaldhananjay26@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-      <button class="btn btn-ghost" type="button" id="copyEmail">Copy email address</button>
       <a class="btn btn-ghost" href="https://wa.me/918767103423" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
-      <span class="copied" id="copiedNote" role="status">Copied ✓</span>
     </div>
     <div class="socials reveal">
       <a href="https://github.com/misaldhananjay26-beep" target="_blank" rel="noopener" aria-label="GitHub profile">
@@ -1162,17 +1477,161 @@
     </div>
   </section>
 
+  </div><!-- /#view-home -->
+
+  <!-- ================= ABOUT — SEPARATE PAGE ================= -->
+  <div id="view-about" class="page-view" hidden>
+    <div class="wrap page-topbar">
+      <a class="back-link" href="#top" data-nav-home>← Back to home</a>
+      <span class="page-crumb">Dhananjay Misal · About</span>
+    </div>
+  <section class="wrap page-section" aria-labelledby="aboutTitle">
+    <div class="sec-head reveal">
+      <span class="sec-num">About</span>
+      <h2 class="sec-title" id="aboutTitle">About Dhananjay Misal</h2>
+      <p class="sec-note">Who he is, where he is from, and what he builds.</p>
+    </div>
+    <p class="page-lede reveal">Student innovator from <strong>Jalna, Maharashtra</strong>, founder of <strong>Arjuna Enterprises</strong> — building technology that teaches, guides and solves problems close to home.</p>
+    <div class="about-grid">
+      <div class="about-body reveal">
+        <p class="about-lede">Dhananjay Misal is a <span class="serif-i">student innovator</span> from Jalna, Maharashtra, India, and the founder of Arjuna Enterprises.</p>
+        <p>He builds technology that solves problems close to home. As the builder of <strong>Arjuna PCM Simulation</strong> — part of Arjuna, a free learning platform with interactive Physics, Chemistry and Maths simulations for Class 9–12, JEE and MHT-CET students — he is working to make hands-on, play-first learning available to every student, including those learning in English and Marathi.</p>
+        <p>Two of his hardware builds have been recognised on the national stage at <strong>IIT Delhi</strong>. <strong>CleanSense AutoSan</strong>, an AI + IoT system that monitors railway and public toilets and alerts maintenance staff automatically, finished <strong>1st Runner-Up at the National Innovation Challenge, IIT Delhi</strong>. His <strong>Smart Glasses for the Visually Impaired</strong> — wearable glasses that use sensing and audio feedback to help blind and visually impaired people navigate — were selected among the <strong>Top 10 teams in India at IIT Delhi</strong>.</p>
+        <p>Giving back is part of the work. Dhananjay mentors <strong>300+ students</strong> in AI, robotics and electronics at the <strong>Pravara Public School Atal Tinkering Lab</strong>, guiding them through their first circuits, first code and first competitions. This site is his portfolio: his story, projects, certificates, press coverage, photos and videos, all in one place.</p>
+        <p>To get in touch about education, assistive technology, grassroots innovation or a workshop for your school, use the <a href="#contact" data-nav-home-section="contact">Contact section</a> on the home page.</p>
+      </div>
+      <aside class="fact-box reveal" aria-label="Dhananjay Misal at a glance">
+        <h3>At a glance</h3>
+        <dl>
+          <dt>Name</dt>
+          <dd>Dhananjay Misal</dd>
+          <dt>From</dt>
+          <dd>Jalna, Maharashtra, India <span>Pravaranagar, Maharashtra</span></dd>
+          <dt>Role</dt>
+          <dd>Student innovator <span>Founder of Arjuna Enterprises</span></dd>
+          <dt>Known for</dt>
+          <dd>Arjuna PCM Simulation <span>CleanSense AutoSan · Smart Glasses for the Visually Impaired</span></dd>
+          <dt>Recognition</dt>
+          <dd>1st Runner-Up, IIT Delhi — CleanSense AutoSan <span>Top 10 in India, IIT Delhi — Smart Glasses</span></dd>
+          <dt>Mentoring</dt>
+          <dd>300+ students <span>Pravara Public School Atal Tinkering Lab</span></dd>
+        </dl>
+      </aside>
+    </div>
+    <div class="about-builds">
+      <div class="about-build reveal">
+        <div class="about-tag">Education · Arjuna</div>
+        <h3>Arjuna PCM Simulation</h3>
+        <p>Interactive Physics, Chemistry and Maths simulations that students learn by exploring — built for Class 9–12, JEE and MHT-CET learners as part of the free Arjuna learning platform.</p>
+      </div>
+      <div class="about-build reveal">
+        <div class="about-tag">IIT Delhi · 1st Runner-Up</div>
+        <h3>CleanSense AutoSan</h3>
+        <p>An AI + IoT monitoring unit for railway and public toilets that tracks water levels, odour and cleaning intervals and alerts staff automatically. 1st Runner-Up at the National Innovation Challenge, IIT Delhi.</p>
+      </div>
+      <div class="about-build reveal">
+        <div class="about-tag">IIT Delhi · Top 10 in India</div>
+        <h3>Smart Glasses for the Visually Impaired</h3>
+        <p>Wearable glasses combining distance sensing, object detection and audio feedback so blind and visually impaired people can sense obstacles and navigate independently. Selected among the Top 10 teams in India at IIT Delhi.</p>
+      </div>
+    </div>
+    <div class="page-foot">
+      <a class="back-link" href="#top" data-nav-home>← Back to home</a>
+      <a class="page-foot-link" href="#/privacy" data-nav-page="privacy">Privacy Policy →</a>
+    </div>
+  </section>
+  </div><!-- /#view-about -->
+
+  <!-- ================= PRIVACY POLICY — SEPARATE PAGE ================= -->
+  <div id="view-privacy" class="page-view" hidden>
+    <div class="wrap page-topbar">
+      <a class="back-link" href="#top" data-nav-home>← Back to home</a>
+      <span class="page-crumb">Dhananjay Misal · Privacy</span>
+    </div>
+  <section class="wrap page-section" aria-labelledby="privacyTitle">
+    <div class="sec-head reveal">
+      <span class="sec-num">Legal</span>
+      <h2 class="sec-title" id="privacyTitle">Privacy Policy</h2>
+      <p class="sec-note">In plain language — what this site does and does not collect, and how Google ads use cookies.</p>
+    </div>
+    <div class="policy-wrap reveal">
+      <p class="policy-updated">Last updated: 4 December 2026 · For arjunapro.site</p>
+      <p>This is the personal portfolio website of Dhananjay Misal. This policy explains, in plain language, what information this site collects, how advertising on this site works, and the choices you have. If anything here is unclear, please get in touch through the <a href="#contact" data-nav-home-section="contact">Contact section</a> of this site, or by email at <a href="mailto:misaldhananjay26@gmail.com">misaldhananjay26@gmail.com</a>.</p>
+
+      <h3>1. What this site collects directly: nothing</h3>
+      <p><strong>This site does not collect personal information directly.</strong> There are no user accounts, no sign-up or login, and no forms on this site that store your data. You do not need to enter your name, email address or any other personal details to view any page, photo, video or certificate here.</p>
+      <p>The site is a static portfolio — pages, photos and videos that you simply view in your browser. Browsing this site does not create a profile of you on this site.</p>
+
+      <h3>2. If you choose to get in touch</h3>
+      <p>The <a href="#contact" data-nav-home-section="contact">Contact section</a> offers links to email and WhatsApp. If you tap one of those links, you leave this site and communicate through your own email app or WhatsApp instead. Whatever you choose to send in that message is handled by your email provider or WhatsApp under their own privacy policies — it is not stored by this website.</p>
+
+      <h3>3. Advertising, Google AdSense and cookies</h3>
+      <p>This site uses <strong>Google AdSense</strong> to show advertisements. Google and its partners use <strong>cookies</strong> — small files stored in your browser — and similar technologies to show ads, including personalised ads based on your previous visits to this site and other websites, and to measure how ads perform.</p>
+      <ul>
+        <li>Google, as a third-party vendor, uses cookies to serve ads on this site.</li>
+        <li>Google's advertising cookies enable Google and its partners to show you ads based on your visits to this site and/or other sites on the internet.</li>
+        <li>Other third-party vendors and ad networks may also use cookies, web beacons or similar technologies to measure the effectiveness of their advertisements or to personalise the advertising content you see.</li>
+      </ul>
+      <p>This site itself does not set advertising cookies — they are set by Google and its advertising partners when ads are shown.</p>
+
+      <h3>4. How to opt out of personalised ads</h3>
+      <div class="policy-callout">
+        <p>You can opt out of personalised advertising at any time in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings — adssettings.google.com</a>. There you can turn personalised ads off or adjust what they are based on. Opting out does not remove ads altogether — you will still see ads, but they will not be personalised to you.</p>
+      </div>
+      <p>You can also block or delete cookies in your browser settings. Most browsers let you clear cookies and choose whether to accept them. Blocking cookies will not stop you from viewing this site.</p>
+
+      <h3>5. Links to other websites</h3>
+      <p>This site links out to other websites and profiles — for example GitHub, LinkedIn, Instagram, X, the Arjuna platform and the CleanSense AutoSan site. This policy covers this site only. When you follow a link to another site, that site's own privacy policy applies.</p>
+
+      <h3>6. Children's privacy</h3>
+      <p>This site is a public portfolio and is not directed at children under 13. It does not knowingly collect personal information from anyone, including children, because it has no accounts, forms or sign-ups. If you are a parent or guardian and believe a child has sent personal information through the email or WhatsApp links on this site, please contact us using the details below and we will ask the relevant email or messaging provider's process to be followed and will not use that information for any other purpose.</p>
+
+      <h3>7. Changes to this policy</h3>
+      <p>If this policy changes — for example, if the site adds a new service — this page will be updated and the “Last updated” date at the top will change. Please check back here if you want the latest version.</p>
+
+      <h3>8. Contact about privacy</h3>
+      <p><strong>Site owner:</strong> Dhananjay Misal, Jalna / Pravaranagar, Maharashtra, India.</p>
+      <p>If you have a question about this Privacy Policy or about how this site handles information, please email <a href="mailto:misaldhananjay26@gmail.com">misaldhananjay26@gmail.com</a> or reach out through the <a href="#contact" data-nav-home-section="contact">Contact section</a> of this site, where you will find the email and WhatsApp options.</p>
+    </div>
+    <div class="page-foot">
+      <a class="back-link" href="#top" data-nav-home>← Back to home</a>
+      <a class="page-foot-link" href="#/about" data-nav-page="about">About Dhananjay Misal →</a>
+    </div>
+  </section>
+  </div><!-- /#view-privacy -->
+
   <footer>
-    <div class="wrap foot-in">
-      <span>© <span id="year">2026</span> <b>Dhananjay Misal</b> · Pravaranagar, Maharashtra, India</span>
-      <span class="foot-links">
-        <a href="https://arjunapro.site" target="_blank" rel="noopener">Previous site</a>
-        <a href="#top">Back to top ↑</a>
-      </span>
-      <span>Made by <b>Dhananjay Misal</b></span>
+    <div class="wrap">
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#/about" data-nav-page="about">About</a>
+        <a href="#/privacy" class="foot-privacy" data-nav-page="privacy">Privacy Policy</a>
+        <a href="#contact">Contact</a>
+        <a href="#work">Work</a>
+        <a href="#story">Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#videos">Videos</a>
+      </nav>
+      <div class="foot-in">
+        <span>© <span id="year">2026</span> <b>Dhananjay Misal</b> · Pravaranagar, Maharashtra, India</span>
+        <span class="foot-links">
+          <a href="#/about" data-nav-page="about">About</a>
+          <a href="#/privacy" data-nav-page="privacy">Privacy Policy</a>
+          <a href="#top" data-nav-home>Back to top ↑</a>
+        </span>
+        <span>Made by <b>Dhananjay Misal</b></span>
+      </div>
     </div>
   </footer>
 </main>
+
+
+<div class="float-stack">
+  <button class="to-top" id="toTopBtn" type="button" aria-label="Back to top">↑</button>
+  <a class="wa-float" href="https://wa.me/918767103423" target="_blank" rel="noopener" aria-label="Chat with Dhananjay on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.43 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+</div>
 
 <dialog id="lightbox" aria-label="Media viewer">
   <div class="lb-card">
@@ -1245,6 +1704,63 @@
     });
   }
 
+  /* ---------- scroll progress (thin saffron line) ---------- */
+  (function(){
+    var bar = document.getElementById("scrollProgress");
+    if (!bar) return;
+    var ticking = false;
+    function update(){
+      ticking = false;
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - doc.clientHeight;
+      var y = window.scrollY || doc.scrollTop || 0;
+      var p = max > 0 ? (y / max) * 100 : 0;
+      bar.style.width = p + "%";
+    }
+    window.addEventListener("scroll", function(){
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  })();
+
+  /* ---------- animated counters ---------- */
+  (function(){
+    var stats = document.getElementById("statsBar");
+    if (!stats) return;
+    var counters = stats.querySelectorAll(".count");
+    if (!counters.length) return;
+    function setFinal(){
+      counters.forEach(function(el){ el.textContent = el.getAttribute("data-target"); });
+    }
+    if (prefersReduced || !("IntersectionObserver" in window)) { setFinal(); return; }
+    var done = false;
+    function animate(){
+      if (done) return; done = true;
+      var duration = 1400, start = null;
+      function frame(ts){
+        if (!start) start = ts;
+        var t = Math.min(1, (ts - start) / duration);
+        var eased = 1 - Math.pow(1 - t, 3);
+        counters.forEach(function(el){
+          var target = parseInt(el.getAttribute("data-target"), 10) || 0;
+          el.textContent = Math.round(target * eased);
+        });
+        if (t < 1) requestAnimationFrame(frame);
+        else setFinal();
+      }
+      /* start from 0 only when animation actually runs */
+      counters.forEach(function(el){ el.textContent = "0"; });
+      requestAnimationFrame(frame);
+    }
+    var co = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { animate(); co.disconnect(); } });
+    }, { threshold: 0.35 });
+    co.observe(stats);
+    /* safety: if observer never fires, leave the real numbers in place */
+    setTimeout(function(){ if (!done) { /* numbers already show final values in markup */ } }, 4000);
+  })();
+
   /* (No reveal-on-scroll: every section renders immediately.) */
 
   /* scroll-spy */
@@ -1261,7 +1777,7 @@
         }
       });
     }, { rootMargin: "-30% 0px -60% 0px" });
-    ["work","story","recognition","gallery","videos","contact"].forEach(function(id){
+    ["work","story","recognition","press","gallery","videos","contact"].forEach(function(id){
       var s = document.getElementById(id);
       if (s) so.observe(s);
     });
@@ -1309,29 +1825,216 @@
   document.getElementById("lbClose").addEventListener("click", function(){ dlg.close(); });
   dlg.addEventListener("click", function(e){ if (e.target === dlg) dlg.close(); });
 
-  /* copy email */
-  var copyBtn = document.getElementById("copyEmail");
-  var note = document.getElementById("copiedNote");
-  copyBtn.addEventListener("click", function(){
-    var email = "misaldhananjay26@gmail.com";
-    function done(){
-      note.classList.add("show");
-      setTimeout(function(){ note.classList.remove("show"); }, 2200);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(email).then(done, function(){ fallback(); });
-    } else { fallback(); }
-    function fallback(){
-      var ta = document.createElement("textarea");
-      ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand("copy"); done(); } catch (e) {}
-      document.body.removeChild(ta);
-    }
-  });
-
   /* footer year */
   document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(pointer: fine)").matches;
+
+  /* mobile menu */
+  var menuBtn = document.getElementById("menuBtn");
+  var mainNav = document.getElementById("mainNav");
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener("click", function(){
+      var open = mainNav.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      menuBtn.textContent = open ? "✕" : "☰";
+      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    mainNav.querySelectorAll("a").forEach(function(a){
+      a.addEventListener("click", function(){
+        mainNav.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded","false");
+        menuBtn.textContent = "☰";
+      });
+    });
+  }
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (!reduced && "IntersectionObserver" in window) {
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("revealed"); ro.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    revealEls.forEach(function(el){ ro.observe(el); });
+  }
+
+  /* hero parallax + mouse glow */
+  var heroPhoto = document.querySelector(".hero-photo");
+  var glow = document.getElementById("mouseGlow");
+  if (!reduced) {
+    var ticking = false;
+    window.addEventListener("scroll", function(){
+      if (!ticking) { ticking = true; requestAnimationFrame(function(){
+        ticking = false;
+        if (heroPhoto && window.scrollY < 900) heroPhoto.style.transform = "translateY(" + (window.scrollY * 0.06) + "px)";
+      }); }
+    }, { passive: true });
+    if (finePointer && glow) {
+      document.addEventListener("mousemove", function(e){
+        glow.style.left = e.clientX + "px"; glow.style.top = e.clientY + "px"; glow.style.opacity = "1";
+      });
+      document.addEventListener("mouseleave", function(){ glow.style.opacity = "0"; });
+    }
+  }
+
+  /* hero language toggle */
+  var heroLine = document.getElementById("heroLine");
+  var lines = {
+    en: 'I build technology that <span class="serif-i">teaches,</span> technology that <span class="serif-i">guides,</span> and technology that <span class="serif-i">cleans up after us.</span>',
+    hi: 'मैं ऐसी तकनीक बनाता हूँ जो <span class="serif-i">सिखाती है,</span> जो <span class="serif-i">राह दिखाती है,</span> और जो <span class="serif-i">हमारे बाद सफ़ाई करती है।</span>',
+    mr: 'मी अशी तंत्रज्ञान बनवतो जे <span class="serif-i">शिकवते,</span> जे <span class="serif-i">मार्ग दाखवते,</span> आणि जे <span class="serif-i">आपल्या मागे स्वच्छता करते.</span>'
+  };
+  document.querySelectorAll(".lang-toggle button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll(".lang-toggle button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      if (heroLine) heroLine.innerHTML = lines[btn.getAttribute("data-lang")] || lines.en;
+    });
+  });
+
+  /* timeline draw on scroll */
+  var tl = document.getElementById("journeyTimeline");
+  var tlFill = document.getElementById("tlFill");
+  if (tl && tlFill) {
+    function updateTl(){
+      var r = tl.getBoundingClientRect();
+      var vh = window.innerHeight || 800;
+      var total = r.height - vh * 0.35;
+      var done = Math.min(Math.max((vh * 0.72 - r.top) / Math.max(total,1), 0), 1);
+      tlFill.style.height = (done * 100) + "%";
+    }
+    window.addEventListener("scroll", updateTl, { passive: true });
+    window.addEventListener("resize", updateTl);
+    updateTl();
+  }
+
+  /* gallery filters */
+  var chips = document.querySelectorAll(".filter-chips button");
+  var gItems = document.querySelectorAll("#gallery .g-item");
+  var gCount = document.getElementById("galleryCount");
+  function applyFilter(f){
+    var n = 0;
+    gItems.forEach(function(it){
+      var cats = (it.getAttribute("data-cat") || "").split(/\s+/);
+      var show = (f === "all" || cats.indexOf(f) !== -1);
+      it.classList.toggle("is-hidden", !show);
+      if (show) n++;
+    });
+    if (gCount) gCount.textContent = n + (n === 1 ? " photo" : " photos") + (f === "all" ? " in the gallery" : " in this view") + " — tap any photo to view it full-size.";
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      applyFilter(chip.getAttribute("data-filter"));
+    });
+  });
+  applyFilter("all");
+
+  /* certificate carousel */
+  var track = document.getElementById("certTrack");
+  var prev = document.getElementById("certPrev"), next = document.getElementById("certNext");
+  if (track && prev && next) {
+    function step(dir){ track.scrollBy({ left: dir * Math.min(track.clientWidth * 0.85, 680), behavior: reduced ? "auto" : "smooth" }); }
+    prev.addEventListener("click", function(){ step(-1); });
+    next.addEventListener("click", function(){ step(1); });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById("toTopBtn");
+  if (toTop) {
+    window.addEventListener("scroll", function(){ toTop.classList.toggle("show", window.scrollY > 600); }, { passive: true });
+    toTop.addEventListener("click", function(){ window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" }); });
+  }
+
+})();
+</script>
+<script>
+(function(){
+  "use strict";
+  var homeView = document.getElementById("view-home");
+  var aboutView = document.getElementById("view-about");
+  var privacyView = document.getElementById("view-privacy");
+  var homeTitle = document.title;
+  var titles = {
+    about: "About — Dhananjay Misal | Young Innovator & Founder of Arjuna",
+    privacy: "Privacy Policy — Dhananjay Misal | arjunapro.site"
+  };
+  var current = "home";
+  function showView(name, sectionId, push){
+    current = name;
+    if (homeView) homeView.hidden = name !== "home";
+    if (aboutView) aboutView.hidden = name !== "about";
+    if (privacyView) privacyView.hidden = name !== "privacy";
+    document.title = name === "home" ? homeTitle : (titles[name] || homeTitle);
+    document.body.setAttribute("data-view", name);
+    if (push) {
+      var target = name === "home" ? (sectionId ? "#" + sectionId : "#top") : "#/" + name;
+      if (window.location.hash !== target) {
+        try { history.pushState(null, "", target); } catch (e) { window.location.hash = target; }
+      }
+    }
+    if (name !== "home") {
+      window.scrollTo(0, 0);
+      var heading = document.querySelector(name === "about" ? "#aboutTitle" : "#privacyTitle");
+      if (heading) { heading.setAttribute("tabindex", "-1"); heading.focus({ preventScroll: true }); }
+      /* reveal content inside the newly shown page */
+      var view = name === "about" ? aboutView : privacyView;
+      if (view) view.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("revealed"); });
+    } else if (sectionId) {
+      var el = document.getElementById(sectionId);
+      if (el) { setTimeout(function(){ el.scrollIntoView(); }, 30); }
+      else { window.scrollTo(0, 0); }
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+  function viewFromHash(hash){
+    if (hash === "#/privacy" || hash === "#privacy") return "privacy";
+    if (hash === "#/about" || hash === "#about") return "about";
+    return null;
+  }
+  document.querySelectorAll("[data-nav-page]").forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      showView(a.getAttribute("data-nav-page"), null, true);
+    });
+  });
+  document.querySelectorAll("[data-nav-home]").forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      showView("home", null, true);
+    });
+  });
+  document.querySelectorAll("[data-nav-home-section]").forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      showView("home", a.getAttribute("data-nav-home-section"), true);
+    });
+  });
+  /* Any in-page section link clicked while on a sub-page returns home first */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    if (a.hasAttribute("data-nav-page") || a.hasAttribute("data-nav-home") || a.hasAttribute("data-nav-home-section")) return;
+    a.addEventListener("click", function(){
+      if (current !== "home") {
+        var id = (a.getAttribute("href") || "").slice(1);
+        showView("home", id || null, true);
+      }
+    });
+  });
+  window.addEventListener("hashchange", function(){
+    var v = viewFromHash(window.location.hash);
+    if (v && v !== current) showView(v, null, false);
+    else if (!v && (window.location.hash === "#top" || window.location.hash === "" || window.location.hash === "#") && current !== "home") showView("home", null, false);
+  });
+  var initial = viewFromHash(window.location.hash);
+  if (initial) showView(initial, null, false);
 })();
 </script>
 </body>
