@@ -11,6 +11,10 @@
 - Mentor at the Pravara ATL Lab (Atal Tinkering Lab), Pravaranagar, Maharashtra; 12+ innovations.
 - Young entrepreneur from Jalna, Maharashtra, India.
 
+## AI guide
+
+- [Arjuna AI Atlas](https://arjunapro.site/ai/) — Dhananjay Misal's separate AI learning website: student-friendly guide to artificial intelligence, with roadmap (https://arjunapro.site/ai/roadmap.html), research papers library (https://arjunapro.site/ai/papers.html) and curated learning sources (https://arjunapro.site/ai/resources.html): AI vs ML vs deep learning, neural networks, CNNs, transformers and LLMs, embeddings/RAG, AI agents and memory, speech, robotics and edge AI, evaluation, privacy and safety, verified research papers worth reading, and a beginner-to-builder roadmap. It also explains how AI is used across Arjuna PCM Simulation, TalentPilot AI (explainable hiring assistance, 75% skills + 25% experience, no auto-rejection), Project Continuum / Memory Reliability Cloud (AI memory reliability prototype), the Intelligent Transformer Arc & Fault Protection lab prototype, Smart Glasses, CleanSense AutoSan, JARVIS/mobile Arjuna voice experiments and the Multi-Crop Intelligent Weeder design.
+
 ## Projects
 
 - [Arjuna PCM Simulation](https://github.com/misaldhananjay26-beep/Arjuna-pcm-simulation) — interactive PCM learning platform.
@@ -22,10 +26,12 @@
 ## Links
 
 - [Portfolio](https://arjunapro.site/)
+- [Arjuna AI Atlas](https://arjunapro.site/ai/)
 - [GitHub](https://github.com/misaldhananjay26-beep)
 - [Instagram](https://www.instagram.com/misaldhananjay_)
 - [LinkedIn](https://www.linkedin.com/in/dhananjay-misal-74a926307)
 - [X](https://x.com/misal53881)
+- [Product Hunt](https://www.producthunt.com/@misal_dhananjay)
 
 ## Media
 
