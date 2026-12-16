@@ -309,6 +309,30 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity 320ms var(--ease),transform 320ms var(--ease)}
 .js .reveal.in{opacity:1;transform:none}
 
+
+/* ---------- Animated hero video + scroll effects ---------- */
+.progress{position:fixed;inset:0 auto auto 0;height:3px;width:100%;z-index:60;
+  background:var(--orange);transform-origin:0 50%;transform:scaleX(0)}
+.stage{position:relative;overflow:hidden;background:#F3E4CC}
+.stage img.poster,.stage video{display:block;width:100%;height:auto;aspect-ratio:1400/788;object-fit:cover}
+.stage video{position:absolute;inset:0;height:100%;opacity:0;transition:opacity 600ms var(--ease);will-change:transform}
+.stage.playing video{opacity:1}
+.stage::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;pointer-events:none;
+  background:linear-gradient(to top,rgba(34,28,21,.34),rgba(34,28,21,0))}
+.stage .live-chip{position:absolute;left:16px;bottom:14px;z-index:2;display:inline-flex;gap:8px;align-items:center;
+  padding:7px 12px;border-radius:999px;background:rgba(255,248,238,.92);color:var(--ink);
+  font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.live-chip i{width:8px;height:8px;border-radius:50%;background:var(--leaf);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}
+.floaty{animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.js .reveal{transition-duration:520ms}
+.card,.lang,.step,.worlds li{will-change:transform}
+@media (prefers-reduced-motion:reduce){
+  .stage video{display:none}
+  .floaty,.live-chip i{animation:none}
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:36px}
@@ -353,6 +377,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
 </style>
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 <header>
   <div class="wrap header-in">
     <a class="brand" href="../" aria-label="Dhananjay Misal — portfolio home">
@@ -394,8 +419,13 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
     </div>
 
     <figure class="figure">
-      <img src="assets/hero-island.svg" width="1400" height="788" fetchpriority="high" decoding="async"
-           alt="Pintu the robot waving with Chintu the owl, Rani the fox and Golu the turtle on the island learning world of Chimukli AI Shala" />
+      <div class="stage" id="heroStage">
+        <img class="poster" src="assets/hero-island.svg" width="1400" height="788" fetchpriority="high" decoding="async"
+             alt="Pintu the robot waving with Chintu the owl, Rani the fox and Golu the turtle on the island learning world of Chimukli AI Shala" />
+        <video id="heroVideo" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"
+               data-video-b64="assets/hero-loop.b64"></video>
+        <span class="live-chip" aria-hidden="true"><i></i> Pintu says hello</span>
+      </div>
       <figcaption>
         <span><strong>पिंटू, चिंटू, राणी and गोलू</strong> — the original buddies of Chimukli AI Shala.</span>
         <span>The island quest map children will travel, level by level.</span>
@@ -403,10 +433,10 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
     </figure>
 
     <div class="stats" aria-label="Chimukli AI Shala at a glance">
-      <div><b>54</b><span>Lessons</span></div>
-      <div><b>8</b><span>Quest worlds</span></div>
-      <div><b>3</b><span>Languages</span></div>
-      <div><b>991</b><span>Voice clips / language</span></div>
+      <div><b data-count="54">54</b><span>Lessons</span></div>
+      <div><b data-count="8">8</b><span>Quest worlds</span></div>
+      <div><b data-count="3">3</b><span>Languages</span></div>
+      <div><b data-count="991">991</b><span>Voice clips / language</span></div>
     </div>
   </div>
 
@@ -450,7 +480,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
       </article>
     </div>
 
-    <figure class="figure">
+    <figure class="figure floaty">
       <img src="assets/characters.svg" width="1400" height="666" loading="lazy" decoding="async"
            alt="Pintu the robot, Chintu the owl, Rani the fox and Golu the turtle — the four buddies of Chimukli AI Shala" />
       <figcaption>
@@ -566,7 +596,7 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
           <p>A weekly summary, mastery by world and a printable certificate. An optional parent account to back up progress is planned for launch.</p>
         </li>
       </ul>
-      <figure class="figure">
+      <figure class="figure floaty">
         <img src="assets/classroom.svg" width="1400" height="788" loading="lazy" decoding="async"
              alt="School children learning with Pintu the robot on a tablet in a bright classroom" />
         <figcaption>
@@ -625,21 +655,110 @@ footer{margin-top:72px;border-top:1px solid var(--line);padding:36px 0 44px}
 document.documentElement.classList.add('js');
 document.getElementById('year').textContent = new Date().getFullYear();
 (function () {
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Reveal on scroll, gentle stagger */
   var items = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) ||
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (!('IntersectionObserver' in window) || reduced) {
     items.forEach(function (el) { el.classList.add('in'); });
-    return;
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el, i) {
+      el.style.transitionDelay = (i % 3) * 70 + 'ms';
+      io.observe(el);
+    });
   }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('in');
-        io.unobserve(entry.target);
+
+  /* Stats count-up when visible */
+  var stats = document.querySelectorAll('[data-count]');
+  function countUp(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (reduced || !target) { el.textContent = target; return; }
+    var start = null, dur = 1100;
+    function tick(t) {
+      if (!start) start = t;
+      var p = Math.min((t - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  if ('IntersectionObserver' in window) {
+    var sio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { countUp(e.target); sio.unobserve(e.target); }
+      });
+    }, { threshold: .4 });
+    stats.forEach(function (el) { sio.observe(el); });
+  }
+
+  /* Scroll progress + hero parallax (transform only, rAF-throttled) */
+  var bar = document.getElementById('progress');
+  var stage = document.getElementById('heroStage');
+  var video = document.getElementById('heroVideo');
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+      if (stage && video && !reduced) {
+        var r = stage.getBoundingClientRect();
+        var shift = Math.max(-18, Math.min(18, -r.top * 0.045));
+        video.style.transform = 'translateY(' + shift + 'px) scale(1.06)';
       }
     });
-  }, { rootMargin: '0px 0px -8% 0px' });
-  items.forEach(function (el) { io.observe(el); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Cute hero loop: loaded lazily as a blob, poster shows first.
+     Skipped for reduced-motion, data-saver and very slow connections.
+     Pauses when off-screen or the tab is hidden. */
+  var conn = navigator.connection || {};
+  var saveData = conn.saveData || /2g/.test(conn.effectiveType || '');
+  if (video && stage && !reduced && !saveData && window.fetch && window.Blob) {
+    var loadVideo = function () {
+      fetch(video.getAttribute('data-video-b64'))
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function (b64) {
+          var bin = atob(b64.trim()), bytes = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          video.src = URL.createObjectURL(new Blob([bytes], { type: 'video/mp4' }));
+          video.addEventListener('canplay', function () {
+            stage.classList.add('playing');
+            video.play().catch(function () {});
+          }, { once: true });
+        })
+        .catch(function () { /* poster remains — page still complete */ });
+    };
+    if ('requestIdleCallback' in window) requestIdleCallback(loadVideo, { timeout: 2500 });
+    else setTimeout(loadVideo, 600);
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!video.src) return;
+          if (e.isIntersecting && !document.hidden) video.play().catch(function () {});
+          else video.pause();
+        });
+      }, { threshold: .15 }).observe(stage);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (!video.src) return;
+      if (document.hidden) video.pause();
+      else video.play().catch(function () {});
+    });
+  }
 })();
 </script>
 </body>
